@@ -73,6 +73,10 @@ jupyter notebook
 
 Datasets are not included. Download each one from the Kaggle link above and set the data path at the top of the notebook (`DATA_PATH` or `DATA_DIR`). The next-word notebook downloads its text from Project Gutenberg automatically. A GPU is recommended for the image notebooks (Google Colab works well).
 
+## License
+
+MIT, see [LICENSE](LICENSE).
+
 ## Author
 
 Mark Ayman · [GitHub](https://github.com/Mark-be4o)
